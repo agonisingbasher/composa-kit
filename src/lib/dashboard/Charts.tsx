@@ -2,9 +2,9 @@ import { useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, 
 import { Tr, useTr } from "../utils/i18n";
 import { cn } from "../utils/cn";
 import { sankeyLayout, squarify, type SankeyLink, type SankeyNode } from "./chartLayout";
-import { downsample, linearFit, toCsv, type Datum } from "./chartData";
+import { chartKeyStep, downsample, linearFit, toCsv, type Datum } from "./chartData";
 // The helpers moved to chartData.ts and chartLayout.ts (#50) stay importable from here, as before
-export { downsample, linearFit, toCsv, sankeyLayout, squarify };
+export { chartKeyStep, downsample, linearFit, toCsv, sankeyLayout, squarify };
 export type { Datum, SankeyLink, SankeyNode };
 export type { TreemapRect } from "./chartLayout";
 
